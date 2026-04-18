@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🐾 PawCare Veterinary Clinic — Full Stack Website
 
 A fully responsive, production-ready veterinary clinic website with Node.js/Express backend.
