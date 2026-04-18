@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PawCare Veterinary Clinic</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- MOBILE MENU OVERLAY -->
+<div class="mobile-overlay" id="mobileOverlay"></div>
+
+<!-- NAV -->
+<nav class="nav" id="mainNav">
+  <div class="nav-inner">
+    <div class="brand">PawCare <sup>VET</sup></div>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#team" class="nav-link">Our Team</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+      <li><a href="#appointment" class="nav-link">Contact</a></li>
+      <li class="mobile-cta"><a href="https://wa.me/15558472910" target="_blank" rel="noopener noreferrer" class="btn-dark">WhatsApp</a></li>
+    </ul>
+    <a class="nav-btn whatsapp-cta desktop-cta" href="https://wa.me/15558472910" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+      <span class="whatsapp-icon" aria-hidden="true"></span>
+      WhatsApp
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-left">
+    <div class="hero-eyebrow"><span class="eyebrow-line"></span>Trusted Veterinary Care</div>
+    <h1>Where Every Pet Feels <em>at Home</em></h1>
+    <p class="hero-desc">Compassionate, expert care for your beloved companions — from routine checkups to specialised treatments, we're with you every step of the way.</p>
+    <div class="hero-actions">
+      <a href="#appointment" class="btn-dark">Book Appointment</a>
+      <a href="#services" class="btn-light">Explore Services</a>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-avatars">
+        <div class="av" style="background:#4A7C6B">LM</div>
+        <div class="av" style="background:#C8973A">TK</div>
+        <div class="av" style="background:#1A3C2E">RP</div>
+        <div class="av" style="background:#7C6B4A">AJ</div>
+      </div>
+      <div class="trust-text"><strong>3,200+ pet families</strong> trust PawCare<br>across the city · Rated 4.9 / 5.0</div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-cards">
+      <div class="hero-card-label-top">Today's Schedule</div>
+      <div class="hero-card">
+        <div class="hero-card-label">Next Available</div>
+        <h3>General Wellness Exam</h3>
+        <p>Dr. Sarah Mitchell · 30 min consultation for annual checkups, vaccines &amp; health review</p>
+        <span class="badge-gold">Today, 2:30 PM</span>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-label">Emergency Line</div>
+        <h3>24/7 Urgent Care</h3>
+        <p>Our emergency team is always on call — call (555) 847-2910 anytime</p>
+      </div>
+    </div>
+    <div class="hero-stats-row">
+      <div class="hstat"><div class="hstat-num">12+</div><div class="hstat-label">Years open</div></div>
+      <div class="hstat"><div class="hstat-num">98%</div><div class="hstat-label">Satisfaction</div></div>
+      <div class="hstat"><div class="hstat-num">8</div><div class="hstat-label">Specialists</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span>General Wellness</span><span class="mdot">·</span>
+    <span>Dental Care</span><span class="mdot">·</span>
+    <span>Surgery</span><span class="mdot">·</span>
+    <span>Emergency</span><span class="mdot">·</span>
+    <span>Diagnostics</span><span class="mdot">·</span>
+    <span>Rehabilitation</span><span class="mdot">·</span>
+    <span>Exotic Animals</span><span class="mdot">·</span>
+    <span>Nutrition</span><span class="mdot">·</span>
+    <span>Behavioural Consult</span><span class="mdot">·</span>
+    <span>General Wellness</span><span class="mdot">·</span>
+    <span>Dental Care</span><span class="mdot">·</span>
+    <span>Surgery</span><span class="mdot">·</span>
+    <span>Emergency</span><span class="mdot">·</span>
+    <span>Diagnostics</span><span class="mdot">·</span>
+    <span>Rehabilitation</span><span class="mdot">·</span>
+    <span>Exotic Animals</span><span class="mdot">·</span>
+    <span>Nutrition</span><span class="mdot">·</span>
+    <span>Behavioural Consult</span><span class="mdot">·</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services section-pad" id="services">
+  <div class="container">
+    <div class="section-label">What We Offer</div>
+    <div class="section-title">Comprehensive care<br>for every <em>companion</em></div>
+    <div class="svc-grid">
+      <div class="svc-item reveal">
+        <div class="svc-num">01</div>
+        <div class="svc-icon-wrap">🩺</div>
+        <div class="svc-name">General Wellness</div>
+        <p class="svc-desc">Annual exams, vaccinations, parasite prevention and routine bloodwork to keep your pet thriving.</p>
+      </div>
+      <div class="svc-item reveal">
+        <div class="svc-num">02</div>
+        <div class="svc-icon-wrap">🔬</div>
+        <div class="svc-name">Advanced Diagnostics</div>
+        <p class="svc-desc">In-house lab, digital X-rays, ultrasound and pathology for fast, accurate results.</p>
+      </div>
+      <div class="svc-item reveal">
+        <div class="svc-num">03</div>
+        <div class="svc-icon-wrap">🦷</div>
+        <div class="svc-name">Dental Care</div>
+        <p class="svc-desc">Professional cleaning, extractions and oral health exams under safe, monitored anaesthesia.</p>
+      </div>
+      <div class="svc-item reveal">
+        <div class="svc-num">04</div>
+        <div class="svc-icon-wrap">🏥</div>
+        <div class="svc-name">Surgery</div>
+        <p class="svc-desc">Soft tissue, orthopaedic and minimally invasive procedures with board-certified surgeons.</p>
+      </div>
+      <div class="svc-item reveal">
+        <div class="svc-num">05</div>
+        <div class="svc-icon-wrap">🚨</div>
+        <div class="svc-name">Emergency Care</div>
+        <p class="svc-desc">Round-the-clock urgent care with a dedicated team ready for any critical situation.</p>
+      </div>
+      <div class="svc-item reveal">
+        <div class="svc-num">06</div>
+        <div class="svc-icon-wrap">🐾</div>
+        <div class="svc-name">Rehabilitation</div>
+        <p class="svc-desc">Post-surgical recovery, hydrotherapy and physical therapy tailored to your pet's needs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-strip" id="about">
+  <div class="about-left reveal">
+    <div class="section-label">About PawCare</div>
+    <div class="section-title">A clinic built on <em>love</em><br>for animals</div>
+    <p>Founded in 2012, PawCare has grown from a small neighbourhood practice into the city's most trusted veterinary destination — without ever losing the personal touch that defines us.</p>
+    <p>Every member of our team shares one belief: exceptional medical care and genuine compassion are not mutually exclusive. Your pet receives both, every visit.</p>
+    <div class="values-list">
+      <div class="value-item">
+        <div class="value-dot"></div>
+        <div><strong>Fear-free approach</strong><p>We use low-stress handling techniques so every visit is as gentle as possible.</p></div>
+      </div>
+      <div class="value-item">
+        <div class="value-dot"></div>
+        <div><strong>Transparent pricing</strong><p>You'll always know the cost before any procedure. No surprises — ever.</p></div>
+      </div>
+      <div class="value-item">
+        <div class="value-dot"></div>
+        <div><strong>Continuing education</strong><p>Our vets attend regular conferences so your pet benefits from the latest advances.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="about-right reveal">
+    <div class="big-quote">"The relationship between a pet and their vet should be built on trust, consistency, and genuine care — not just transactions."</div>
+    <div class="quote-attr">— Dr. Sarah Mitchell, Chief Veterinarian</div>
+    <div class="about-stats">
+      <div class="astat"><div class="astat-num">3,200+</div><div class="astat-label">Pets treated annually</div></div>
+      <div class="astat"><div class="astat-num">8</div><div class="astat-label">Board-certified specialists</div></div>
+      <div class="astat astat-dark"><div class="astat-num">98%</div><div class="astat-label">Client satisfaction · 12 years</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team section-pad" id="team">
+  <div class="container">
+    <div class="section-label">Our Specialists</div>
+    <div class="section-title">Meet the team that <em>cares</em></div>
+    <div class="team-grid">
+      <div class="team-card reveal">
+        <div class="team-photo" style="background:#1A3C2E"><div class="team-initials">SM</div></div>
+        <div class="team-body">
+          <div class="team-role">Chief Veterinarian</div>
+          <div class="team-name">Dr. Sarah Mitchell</div>
+          <p class="team-bio">Specialist in internal medicine and oncology with a focus on feline health and pain management.</p>
+          <span class="team-exp">14 years experience</span>
+        </div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-photo" style="background:#C8973A"><div class="team-initials">JR</div></div>
+        <div class="team-body">
+          <div class="team-role">Surgeon</div>
+          <div class="team-name">Dr. James Rivera</div>
+          <p class="team-bio">Board-certified surgeon specialising in orthopaedics, soft tissue repair and minimally invasive techniques.</p>
+          <span class="team-exp">9 years experience</span>
+        </div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-photo" style="background:#4A7C6B"><div class="team-initials">AK</div></div>
+        <div class="team-body">
+          <div class="team-role">Exotic Animal Specialist</div>
+          <div class="team-name">Dr. Amara Kone</div>
+          <p class="team-bio">Expert in avian, reptile and small mammal care — certified exotic specialist with regional recognition.</p>
+          <span class="team-exp">7 years experience</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process section-pad">
+  <div class="container">
+    <div class="section-label" style="color:rgba(255,255,255,.4)">How It Works</div>
+    <div class="section-title" style="color:#fff">Simple steps to <em>great care</em></div>
+    <div class="process-steps">
+      <div class="step reveal">
+        <div class="step-num">01</div>
+        <div class="step-icon">📅</div>
+        <div class="step-name">Book Online</div>
+        <p class="step-desc">Choose your preferred date, time and specialist through our easy booking form or by calling us.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">02</div>
+        <div class="step-icon">🐶</div>
+        <div class="step-name">Arrive & Check In</div>
+        <p class="step-desc">We greet you both warmly. Your pet's records are ready before you even sit down.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">03</div>
+        <div class="step-icon">🩺</div>
+        <div class="step-name">Expert Consultation</div>
+        <p class="step-desc">A thorough, unhurried exam with clear explanations and honest recommendations.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">04</div>
+        <div class="step-icon">💚</div>
+        <div class="step-name">Follow-Up Care</div>
+        <p class="step-desc">We check in after every visit and remain available for questions between appointments.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPOINTMENT -->
+<section class="appt" id="appointment">
+  <div class="appt-info reveal">
+    <div class="section-label">Get in Touch</div>
+    <div class="section-title">Ready to <em>book</em><br>your visit?</div>
+    <p>Same-week appointments are available. Walk-ins welcome for urgent concerns. We're always here for you and your pet.</p>
+    <div class="contact-items">
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div><strong>42 Elm Street, Greenwood</strong><span>Open Mon–Sat, 8am–8pm</span></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div><strong>(555) 847-2910</strong><span>Emergency line available 24/7</span></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">✉️</div>
+        <div><strong>hello@pawcare.vet</strong><span>Reply within 2 hours</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="appt-form-wrap reveal">
+    <div class="form-header">
+      <div class="section-label">Appointment Form</div>
+      <div class="form-title">Fill in your details</div>
+    </div>
+    <div id="formSuccess" class="form-success" style="display:none">
+      <div class="success-icon">✓</div>
+      <h3>Appointment Requested!</h3>
+      <p>We'll confirm your booking via email within 2 hours. See you soon!</p>
+      <button onclick="resetForm()" class="btn-dark" style="margin-top:16px">Book Another</button>
+    </div>
+    <form id="apptForm" class="form-grid" novalidate>
+      <div class="field">
+        <label class="form-label">Your Name *</label>
+        <input class="form-input" type="text" id="name" name="name" placeholder="e.g. Sarah Ahmed" required>
+        <span class="field-error" id="nameErr"></span>
+      </div>
+      <div class="field">
+        <label class="form-label">Phone *</label>
+        <input class="form-input" type="tel" id="phone" name="phone" placeholder="+92 300 000 0000" required>
+        <span class="field-error" id="phoneErr"></span>
+      </div>
+      <div class="field form-full">
+        <label class="form-label">Email *</label>
+        <input class="form-input" type="email" id="email" name="email" placeholder="you@example.com" required>
+        <span class="field-error" id="emailErr"></span>
+      </div>
+      <div class="field">
+        <label class="form-label">Pet Name</label>
+        <input class="form-input" type="text" id="petName" name="petName" placeholder="e.g. Max">
+      </div>
+      <div class="field">
+        <label class="form-label">Pet Type *</label>
+        <select class="form-input" id="petType" name="petType" required>
+          <option value="">Select pet type</option>
+          <option>Dog</option><option>Cat</option><option>Bird</option>
+          <option>Rabbit</option><option>Reptile</option><option>Other</option>
+        </select>
+        <span class="field-error" id="petTypeErr"></span>
+      </div>
+      <div class="field">
+        <label class="form-label">Service *</label>
+        <select class="form-input" id="service" name="service" required>
+          <option value="">Select service</option>
+          <option>Wellness Exam</option><option>Diagnostics</option><option>Dental Care</option>
+          <option>Surgery</option><option>Emergency</option><option>Rehabilitation</option>
+        </select>
+        <span class="field-error" id="serviceErr"></span>
+      </div>
+      <div class="field form-full">
+        <label class="form-label">Preferred Date *</label>
+        <input class="form-input" type="date" id="apptDate" name="apptDate" required>
+        <span class="field-error" id="dateErr"></span>
+      </div>
+      <div class="field form-full">
+        <label class="form-label">Additional Notes</label>
+        <textarea class="form-input" id="notes" name="notes" rows="3" placeholder="Any symptoms, concerns or questions..."></textarea>
+      </div>
+      <div class="form-full">
+        <button type="submit" class="form-submit" id="submitBtn">
+          <span id="submitText">Confirm Appointment →</span>
+          <span id="submitSpinner" style="display:none">Sending...</span>
+        </button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi section-pad" id="testimonials">
+  <div class="container">
+    <div class="section-label">Pet Parent Stories</div>
+    <div class="section-title">Loved by families<br>across the <em>city</em></div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"PawCare saved our golden retriever Max after a sudden emergency. The team was calm, fast, and so deeply caring. We cannot thank them enough."</p>
+        <div class="testi-author">
+          <div class="testi-av" style="background:#4A7C6B">LM</div>
+          <div><div class="testi-name">Laura Mitchell</div><div class="testi-pet">Max's Mum · 3-year patient</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Dr. Mitchell's expertise in feline care is unmatched. My cat Luna gets such thorough, gentle treatment every single visit. Absolutely the best."</p>
+        <div class="testi-author">
+          <div class="testi-av" style="background:#C8973A">TK</div>
+          <div><div class="testi-name">Tom Karim</div><div class="testi-pet">Luna's Dad · 5-year patient</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Brought my rescue parrot to Dr. Kone — brilliant, patient, and knowledgeable. My bird actually looks forward to visits now. Incredible team."</p>
+        <div class="testi-author">
+          <div class="testi-av" style="background:#1A3C2E">RP</div>
+          <div><div class="testi-name">Rania Patel</div><div class="testi-pet">Exotic bird owner · 2-year patient</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand-col">
+      <div class="footer-brand">PawCare <span>Vet</span></div>
+      <p class="footer-tagline">Compassionate veterinary care for your beloved pets. We treat them like family.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Wellness Exams</a></li>
+        <li><a href="#services">Diagnostics</a></li>
+        <li><a href="#services">Surgery</a></li>
+        <li><a href="#services">Emergency</a></li>
+        <li><a href="#services">Rehabilitation</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Clinic</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#team">Our Team</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="#">42 Elm Street</a></li>
+        <li><a href="tel:5558472910">(555) 847-2910</a></li>
+        <li><a href="mailto:hello@pawcare.vet">hello@pawcare.vet</a></li>
+        <li><a href="#">Mon–Sat 8am–8pm</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2026 PawCare Veterinary Clinic. All rights reserved.</div>
+    <div class="footer-badge"><div class="badge-dot"></div>All systems operational</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
